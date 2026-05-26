@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Laravel",
+    "icon": "https://cdn.simpleicons.org/laravel"
+  },
+  {
+    "name": "React",
+    "icon": "https://cdn.simpleicons.org/react"
+  },
+  {
+    "name": "PHP",
+    "icon": "https://cdn.simpleicons.org/php"
+  },
+  {
+    "name": "JavaScript",
+    "icon": "https://cdn.simpleicons.org/javascript"
+  },
+  {
+    "name": "HTML5",
+    "icon": "https://cdn.simpleicons.org/html5"
+  },
+  {
+    "name": "CSS3",
+    "icon": "https://cdn.simpleicons.org/css"
+  },
+  {
+    "name": "Laragon",
+    "icon": "https://cdn.simpleicons.org/laragon"
+  },
+  {
+    "name": "XAMPP",
+    "icon": "https://www.apachefriends.org/images/xampp-logo-ac950edf.svg"
+  }
+]
